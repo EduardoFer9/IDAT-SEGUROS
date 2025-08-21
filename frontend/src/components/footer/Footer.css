@@ -1,0 +1,9 @@
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  width: 100%;
+  font-size: 0.9rem;
+  margin-top: auto; /* Empuja el footer hacia abajo */
+}

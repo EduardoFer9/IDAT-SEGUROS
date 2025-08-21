@@ -1,0 +1,6 @@
+@SegurosIDAT.API_HostAddress = http://localhost:5063
+
+GET {{SegurosIDAT.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

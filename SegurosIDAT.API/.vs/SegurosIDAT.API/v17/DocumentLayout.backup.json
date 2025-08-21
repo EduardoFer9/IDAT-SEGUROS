@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\controller\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:controller\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\controller\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:controller\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\controller\\planescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:controller\\planescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\controller\\cotizacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:controller\\cotizacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\models\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:models\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SegurosIDAT.API.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\segurosidat.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:segurosidat.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\models\\cotizacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:models\\cotizacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|c:\\users\\oscar\\desktop\\ec4_seguros_idat\\ec4_seguros_idat\\segurosidat.api\\segurosidat.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7E459C06-A296-D7BE-FD2D-6692225059E5}|SegurosIDAT.API.csproj|solutionrelative:segurosidat.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controller\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\ClientesController.cs",
+              "RelativeToolTip": "Controller\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T00:38:03.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T04:10:49.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T00:38:20.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T00:18:44.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T00:37:25.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VehiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\VehiculoController.cs",
+              "RelativeDocumentMoniker": "Controller\\VehiculoController.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\VehiculoController.cs",
+              "RelativeToolTip": "Controller\\VehiculoController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:24:24.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlanesController.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\PlanesController.cs",
+              "RelativeDocumentMoniker": "Controller\\PlanesController.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\PlanesController.cs",
+              "RelativeToolTip": "Controller\\PlanesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:19:45.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cotizacion.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Cotizacion.cs",
+              "RelativeDocumentMoniker": "Models\\Cotizacion.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Cotizacion.cs",
+              "RelativeToolTip": "Models\\Cotizacion.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:23:18.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CotizacionesController.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\CotizacionesController.cs",
+              "RelativeDocumentMoniker": "Controller\\CotizacionesController.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Controller\\CotizacionesController.cs",
+              "RelativeToolTip": "Controller\\CotizacionesController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:26:16.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T00:31:41.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SegurosIDAT.API.csproj",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.csproj",
+              "RelativeDocumentMoniker": "SegurosIDAT.API.csproj",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.csproj",
+              "RelativeToolTip": "SegurosIDAT.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T00:36:59.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Plan.cs",
+              "RelativeDocumentMoniker": "Models\\Plan.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Plan.cs",
+              "RelativeToolTip": "Models\\Plan.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:23:02.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "Models\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T03:22:47.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SegurosIDAT.API.csproj.user",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.csproj.user",
+              "RelativeDocumentMoniker": "SegurosIDAT.API.csproj.user",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.csproj.user",
+              "RelativeToolTip": "SegurosIDAT.API.csproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-08-11T05:21:52.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SegurosIDAT.API.http",
+              "DocumentMoniker": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.http",
+              "RelativeDocumentMoniker": "SegurosIDAT.API.http",
+              "ToolTip": "C:\\Users\\OSCAR\\Desktop\\EC4_Seguros_Idat\\EC4_Seguros_Idat\\SegurosIDAT.API\\SegurosIDAT.API.http",
+              "RelativeToolTip": "SegurosIDAT.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-10T00:17:06.573Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
